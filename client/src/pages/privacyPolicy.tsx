@@ -2,21 +2,10 @@ import '../styles/landingpage.css';
 
 export default function PrivacyPolicy() {
   return (
-    <div className="lp-root">
-      {/* Top Navigation */}
-      <nav className="lp-nav">
-        <a href="/" className="lp-logo" style={{ textDecoration: 'none' }}>
-          [Your Name / Logo]
-        </a>
-        <div className="lp-nav-links">
-          <a href="/">← Back to Portfolio</a>
-        </div>
-      </nav>
-
       {/* Header */}
       <header className="lp-hero">
         <p className="lp-eyebrow">Last Updated: December 17, 2026</p>
-        <h1>Privacy Policy</h1>
+        <h2>Privacy Policy</h2>
         <p className="lp-role">
           This Privacy Policy describes how your information is handled when you
           visit this website.
