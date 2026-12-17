@@ -1,67 +1,92 @@
-// PrivacyPolicy.tsx
-import "../styles/landingpage.css";
-
-const SECTIONS = [
-  {
-    title: "Overview",
-    body: "This privacy policy describes how eric-stout.com collects, uses, and handles information when you visit. Your privacy matters, and this site aims to be transparent about its practices.",
-  },
-  {
-    title: "Information collected",
-    body: "The site may collect basic analytics such as pages visited and referring URL through third-party tools. If you reach out via email, your name and address may be stored to respond to your message. Cookies or similar technologies may be used to improve user experience — you can disable these in your browser settings at any time.",
-  },
-  {
-    title: "How information is used",
-    body: "Any information collected is used solely to understand how visitors use the site and to respond to direct inquiries. Your information is never sold to third parties or used for advertising purposes.",
-  },
-  {
-    title: "Third-party services",
-    body: "The site may use third-party services such as hosting providers or analytics platforms that have their own privacy practices. These services are selected carefully, but their policies govern how they handle data on their end.",
-  },
-  {
-    title: "Data retention",
-    body: "Contact information is retained only as long as necessary to respond to your inquiry. Aggregate analytics data may be retained longer to understand long-term usage trends.",
-  },
-  {
-    title: "Your rights",
-    body: "You have the right to request access to, correction of, or deletion of any personal information you've provided. To make such a request, please reach out via the contact information below.",
-  },
-  {
-    title: "Children's privacy",
-    body: "This site is not directed at children under the age of 13, and no personal information is knowingly collected from minors.",
-  },
-  {
-    title: "Changes to this policy",
-    body: 'This policy may be updated occasionally. When changes are made, the "last updated" date at the top of this page will be revised. Continued use of the site following any update constitutes acceptance of the revised policy.',
-  },
-  {
-    title: "Contact",
-    body: "If you have questions about this privacy policy or how your data is handled, feel free to reach out at eric.stout15@gmail.com.",
-  },
-];
+import React from 'react';
+import '../styles/landingpage.css';
 
 export default function PrivacyPolicy() {
   return (
     <div className="lp-root">
-      <section className="lp-section">
-        <p className="lp-eyebrow">Legal</p>
-        <h2 style={{ marginTop: "0.25rem" }}>Privacy Policy</h2>
-        <p style={{ color: "var(--lp-muted, #888)", fontSize: "0.875rem", marginBottom: "2rem" }}>
-          Last updated: June 2025
-        </p>
+      {/* Top Navigation */}
+      <nav className="lp-nav">
+        <a href="/" className="lp-logo" style={{ textDecoration: 'none' }}>
+          [Your Name / Logo]
+        </a>
+        <div className="lp-nav-links">
+          <a href="/">← Back to Portfolio</a>
+        </div>
+      </nav>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.75rem", maxWidth: "680px" }}>
-          {SECTIONS.map(({ title, body }) => (
-            <div key={title}>
-              <h3 style={{ marginBottom: "0.4rem" }}>{title}</h3>
-              <p style={{ margin: 0 }}>{body}</p>
-            </div>
-          ))}
+      {/* Header */}
+      <header className="lp-hero">
+        <p className="lp-eyebrow">Last Updated: December 17, 2026</p>
+        <h1>Privacy Policy</h1>
+        <p className="lp-role">
+          This Privacy Policy describes how your information is handled when you
+          visit this website.
+        </p>
+      </header>
+
+      {/* Section 1 */}
+      <section className="lp-section">
+        <h2>1. Information We Collect</h2>
+        <div className="lp-projects">
+          <div className="lp-card">
+            <h3>Voluntary Information</h3>
+            <p>
+              If you use a contact form or email link on this site, we collect
+              your name, email address, and any message you choose to send.
+            </p>
+          </div>
+          <div className="lp-card">
+            <h3>Automatic Information</h3>
+            <p>
+              Like most websites, our hosting provider may automatically collect
+              basic technical logs (such as your IP address, browser type, and
+              pages visited) to keep the site secure and running properly. We do
+              not use invasive tracking cookies or sell your data.
+            </p>
+          </div>
         </div>
       </section>
 
+      {/* Section 2 (Alternating Surface Background) */}
+      <section className="lp-section lp-alt">
+        <div>
+          <h2>2. How We Use Your Information</h2>
+          <p style={{ color: 'var(--text-muted)', lineHeight: 1.8 }}>
+            We use the information you provide strictly to respond to your
+            inquiries and communicate with you about potential work or projects.
+            We do not share, sell, or rent your personal information to third
+            parties.
+          </p>
+        </div>
+      </section>
+
+      {/* Section 3 */}
+      <section className="lp-section">
+        <h2>3. Third-Party Links</h2>
+        <p style={{ color: 'var(--text-muted)', lineHeight: 1.8 }}>
+          This portfolio may contain links to external sites (such as LinkedIn,
+          GitHub, or client websites). We are not responsible for the privacy
+          practices of those external sites.
+        </p>
+      </section>
+
+      {/* Section 4 (Contact styling) */}
+      <section className="lp-section" id="contact">
+        <h2>4. Your Rights &amp; Contact</h2>
+        <p>
+          You can ask to see, update, or delete any personal information you
+          have sent us at any time. To make a request or ask questions about
+          this policy, please contact:
+        </p>
+        <div className="lp-contact">
+          <span>Eric Stout</span>
+          <a href="mailto:[Your Email Address]">eric.stout15@gmail.com</a>
+        </div>
+      </section>
+
+      {/* Footer */}
       <footer className="lp-footer">
-        Built with React TypeScript · {new Date().getFullYear()}
+        <p>© 2026 [Your Name]. All rights reserved.</p>
       </footer>
     </div>
   );
