@@ -2,6 +2,7 @@ import '../styles/landingpage.css';
 
 export default function PrivacyPolicy() {
   return (
+    <div>
       {/* Header */}
       <header className="lp-hero">
         <p className="lp-eyebrow">Last Updated: December 17, 2026</p>
