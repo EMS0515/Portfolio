@@ -18,8 +18,8 @@ const SKILLS = [
   { label: "Git",        tag: "Tooling"  },
   { label: "Oracle Fusion", tag: "Enterprise Software"  },
   { label: "WebGL2",     tag: "Graphics"  },
-  { label: "project management", tag: "Soft Skill"  },
-  { label: "Buisness procurement", tag: "Soft Skill"  },
+  { label: "Project Management", tag: "Soft Skill"  },
+  { label: "Buisness Financials", tag: "Soft Skill"  },
 ];
 
 const PROJECTS = [
@@ -58,29 +58,31 @@ export const LandingPage = () => {
       <section className="lp-section" id="about">
         <h2>About</h2>
           <p>
-            I am a fulltime student at East Carolina University working on a masters of Science in Computer Science
-            while also working on 2 certifications. Those two certificates being Intelligent systems and Software Engineering.
-            Through my coursework, I have developed a strong foundation in programming principles and problem-solving,
-            with the ability to apply these skills across multiple popular programming languages.
+            As a Project Assistant at Terracon Consultants and a full-time Master of Science in Computer Science student at East Carolina University, 
+            I combine hands-on experience in project operations with advanced training in Software Engineering and Intelligent Systems.
           </p>
           <p>
-            Recently, my focus has shifted toward web development and database-driven applications, where I have been building
-            hands-on experience with modern web technologies and data management using the react framework. I also have experience
-            with software engineering documentation, development processes, and collaborative workflows. I am passionate about
-            continuing to grow as a software engineer and applying my technical skills to real-world projects and professional environments.
+            In my current role at Terracon, I support project managers and other teams in a fast-paced environment, verifying client records, assisting with 
+            invoice preparation, learning internal systems, and training colleagues to streamline daily workflows. Working closely with internal systems and 
+            operational bottlenecks has given me a strong appreciation for how well-designed software and data workflows drive project success.
           </p>
           <p>
-            I am currently developing my own projects while also working full time as a Project Assistant at Terracon Consultants, Inc. where my
-            responsibilities include learning and helping others learn how the company's internal software system works. I also assist project
-            managers setup and maintain their projects in the system. Additionally, I work with other project support team members to find better ways
-            to use the system more efficiently. 
+            Through my graduate studies (having earned my Graduate Certificate in Intelligent Systems and currently completing my Software Engineering certificate), 
+            I specialize in designing and building modern, database-driven web applications using React alongside strong foundations in backend logic, algorithms, 
+            and software architecture.
           </p>
           <p>
-            on my own time I am working on my own projects to further my learning and experiences in web development and 
-            software engineering. I use this website to post my projects in one place other than GitHub. I also use this site to post my resume
-            and other information about myself. I am always looking for new opportunities to learn and grow as a software engineer, and I am 
-            excited to see where my career takes me in the future.
+            Core Technical & Operational Strengths:
+            <ul>
+              Full-Stack Web & Application Development: React, modern front-end frameworks, end-to-end testing, backend logic, and database management
+              Computer Science Foundations: Multi-language programming, software architecture, algorithms, and intelligent systems
+              Engineering & Operations: Technical documentation, Agile/collaborative workflows, system troubleshooting, and cross-team training
+            </ul>
           </p>
+        <p>
+          I am passionate about using my previous experiences from academic training and professional experience to solve operational problems, 
+          contribute ideas to streamline system operations, and continue developing full-stack and intelligent systems projects.
+        </p>
       </section>
 
       <section className="lp-section lp-alt" id="skills">
