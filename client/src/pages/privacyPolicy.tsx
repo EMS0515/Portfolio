@@ -2,80 +2,54 @@ import '../styles/landingpage.css';
 
 export default function PrivacyPolicy() {
   return (
-    <div>
-      {/* Header */}
+    <div className="lp-root">
+      <nav className="lp-nav">
+        <a href="/" className="lp-logo" style={{ textDecoration: 'none' }}>
+          Eric Stout
+        </a>
+        <div className="lp-nav-links">
+          <a href="/">← Back</a>
+        </div>
+      </nav>
+
       <header className="lp-hero">
-        <p className="lp-eyebrow">Last Updated: December 17, 2026</p>
-        <h2>Privacy Policy</h2>
-        <p className="lp-role">
-          This Privacy Policy describes how your information is handled when you
-          visit this website.
-        </p>
+        <p className="lp-eyebrow">Updated December 17, 2026</p>
+        <h1>Privacy Policy</h1>
       </header>
 
-      {/* Section 1 */}
-      <section className="lp-section">
-        <h2>1. Information We Collect</h2>
-        <div className="lp-projects">
-          <div className="lp-card">
-            <h3>Voluntary Information</h3>
-            <p>
-              If you use a contact form or email link on this site, we collect
-              your name, email address, and any message you choose to send.
+      <section className="lp-section" style={{ maxWidth: '68ch', margin: '0 auto' }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+          <div>
+            <h2>Data Collection &amp; Use</h2>
+            <p style={{ color: 'var(--text-muted)' }}>
+              If you contact me, I only use your name, email, and message to reply.
+              My hosting provider logs basic technical data (like IP address and browser type)
+              for security. I do not use tracking cookies, sell data, or share info with third parties.
             </p>
           </div>
-          <div className="lp-card">
-            <h3>Automatic Information</h3>
-            <p>
-              Like most websites, our hosting provider may automatically collect
-              basic technical logs (such as your IP address, browser type, and
-              pages visited) to keep the site secure and running properly. We do
-              not use invasive tracking cookies or sell your data.
+
+          <div>
+            <h2>External Links</h2>
+            <p style={{ color: 'var(--text-muted)' }}>
+              This site links to external websites (like GitHub and LinkedIn) that have
+              their own privacy policies.
             </p>
+          </div>
+
+          <div>
+            <h2>Your Rights &amp; Contact</h2>
+            <p style={{ color: 'var(--text-muted)', marginBottom: '0.75rem' }}>
+              Email me anytime to view or delete any information you’ve sent:
+            </p>
+            <div className="lp-contact">
+              <a href="mailto:eric.stout15@gmail.com">eric.stout15@gmail.com</a>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Section 2 (Alternating Surface Background) */}
-      <section className="lp-section lp-alt">
-        <div>
-          <h2>2. How We Use Your Information</h2>
-          <p style={{ color: 'var(--text-muted)', lineHeight: 1.8 }}>
-            We use the information you provide strictly to respond to your
-            inquiries and communicate with you about potential work or projects.
-            We do not share, sell, or rent your personal information to third
-            parties.
-          </p>
-        </div>
-      </section>
-
-      {/* Section 3 */}
-      <section className="lp-section">
-        <h2>3. Third-Party Links</h2>
-        <p style={{ color: 'var(--text-muted)', lineHeight: 1.8 }}>
-          This portfolio may contain links to external sites (such as LinkedIn,
-          GitHub, or client websites). We are not responsible for the privacy
-          practices of those external sites.
-        </p>
-      </section>
-
-      {/* Section 4 (Contact styling) */}
-      <section className="lp-section" id="contact">
-        <h2>4. Your Rights &amp; Contact</h2>
-        <p>
-          You can ask to see, update, or delete any personal information you
-          have sent us at any time. To make a request or ask questions about
-          this policy, please contact:
-        </p>
-        <div className="lp-contact">
-          <span>Eric Stout</span>
-          <a href="mailto:[Your Email Address]">eric.stout15@gmail.com</a>
-        </div>
-      </section>
-
-      {/* Footer */}
       <footer className="lp-footer">
-        <p>© 2026 [Your Name]. All rights reserved.</p>
+        <p>© 2026 Eric Stout</p>
       </footer>
     </div>
   );
