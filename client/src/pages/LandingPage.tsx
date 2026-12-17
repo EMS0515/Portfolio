@@ -74,9 +74,9 @@ export const LandingPage = () => {
           <p>
             Core Technical & Operational Strengths:
             <ul>
-              Full-Stack Web & Application Development: React, modern front-end frameworks, end-to-end testing, backend logic, and database management
-              Computer Science Foundations: Multi-language programming, software architecture, algorithms, and intelligent systems
-              Engineering & Operations: Technical documentation, Agile/collaborative workflows, system troubleshooting, and cross-team training
+              <li>Full-Stack Web & Application Development: React, modern front-end frameworks, end-to-end testing, backend logic, and database management</li>
+              <li>Computer Science Foundations: Multi-language programming, software architecture, algorithms, and intelligent systems</li>
+              <li>Engineering & Operations: Technical documentation, Agile/collaborative workflows, system troubleshooting, and cross-team training</li>
             </ul>
           </p>
         <p>
